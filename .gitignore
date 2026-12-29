@@ -4,3 +4,26 @@ __pycache__/
 *.py[cod]
 .vscode/
 .DS_Store
+
+# Python virtual environment leftovers
+Activate.ps1
+activate
+activate.bat
+deactivate.bat
+pyvenv.cfg
+*.exe
+
+# Jupyter generated files
+*.desktop
+*.svg
+*.js
+package.json
+package.json.orig
+install.json
+interface-switcher.json
+launch-tree.json
+plugin.json
+third-party-licenses.json
+
+# Jupyter environment file
+jsonpointer
