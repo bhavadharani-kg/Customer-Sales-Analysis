@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Sales Analysis Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>Sales<span>Analytics</span></h2>
+        <p class="menu-title">MAIN MENU</p>
+        <a href="#overview" class="active">Dashboard</a>
+        <a href="#monthly">Monthly Revenue</a>
+        <a href="#categories">Categories</a>
+        <a href="#customers">Top Customers</a>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Customer Sales Dashboard</h1>
+                <p>Business Performance Overview | 2025</p>
+            </div>
+            <div class="status">● Live Dashboard</div>
+        </header>
+
+        <section id="overview">
+            <h2>Key Performance Indicators</h2>
+            <div class="cards">
+                <div class="card">
+                    <p>Total Revenue</p>
+                    <h2 id="revenue">Loading...</h2>
+                </div>
+                <div class="card">
+                    <p>Total Orders</p>
+                    <h2 id="orders">Loading...</h2>
+                </div>
+                <div class="card">
+                    <p>Total Customers</p>
+                    <h2 id="customers-count">Loading...</h2>
+                </div>
+                <div class="card">
+                    <p>Average Order Value</p>
+                    <h2 id="average">Loading...</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="monthly" class="chart-section">
+            <h2>Monthly Revenue Analysis</h2>
+            <div class="chart-box">
+                <canvas id="monthlyChart"></canvas>
+            </div>
+        </section>
+
+        <section id="categories" class="chart-section">
+            <h2>Category-Wise Sales</h2>
+            <div class="chart-box">
+                <canvas id="categoryChart"></canvas>
+            </div>
+        </section>
+
+        <section id="customers" class="chart-section">
+            <h2>Top 10 Customers</h2>
+            <div class="chart-box">
+                <canvas id="customerChart"></canvas>
+            </div>
+        </section>
+
+        <footer>
+            Customer Sales Analysis Project | 2025
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

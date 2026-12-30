@@ -27,3 +27,7 @@ third-party-licenses.json
 
 # Jupyter environment file
 jsonpointer
+jsonpointer
+
+# Allow dashboard JavaScript
+!public/*.js
